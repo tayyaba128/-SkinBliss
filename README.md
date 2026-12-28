@@ -1,3 +1,7 @@
+# 🌸 SkinBliss
+## Your Personal Skincare Product Manager
+
+A Simple React-Based CRUD Application
 SkinBliss is a beginner-friendly CRUD (Create, Read, Update, Delete) web application developed using React.js and Vite. It provides a simple and interactive way to manage skincare products through a clean and user-friendly interface.
 
 ## Features
