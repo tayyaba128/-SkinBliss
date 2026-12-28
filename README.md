@@ -1,16 +1,56 @@
-# React + Vite
+SkinBliss is a beginner-friendly CRUD (Create, Read, Update, Delete) web application developed using React.js and Vite. It provides a simple and interactive way to manage skincare products through a clean and user-friendly interface.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Features
 
-Currently, two official plugins are available:
+- **Create:** Add new skincare products.
+- **Read:** View the list of added products.
+- **Update:** Edit existing product names.
+- **Delete:** Remove products from the list.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## React Concepts Used
 
-## Expanding the ESLint configuration
+- Functional Components
+- JSX
+- useState Hook
+- Event Handling
+- Conditional Rendering
+- Controlled Components
+- Array Methods (map and filter)
+- Form Handling
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Run the Project
+
+1. Clone or download the repository.
+2. Open the project folder in VS Code.
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL provided in the terminal.
+
+## Note
+
+The application currently stores product information in React state. Therefore, the product list resets when the page is refreshed.
+
+## Future Improvements
+
+- Add product categories and descriptions.
+- Improve the user interface.
+- Implement Local Storage for data persistence.
+- Enhance responsive design.
+
+---
+
+**Developed as a beginner React CRUD project.**
